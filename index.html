@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>ESPE - Carreras y Futuro</title>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="styles.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<div class="logo">ESPE <span>Careers</span></div>
+				<nav class="nav">
+					<a href="#carreras">Carreras</a>
+					<a href="#beneficios">Por qué ESPE</a>
+					<a href="#contacto" class="cta">Contacto</a>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="container hero-grid">
+					<div class="hero-text">
+						<h1>Tu futuro comienza en la ESPE</h1>
+						<p>Explora nuestras carreras, descubre oportunidades de investigación, prácticas y una comunidad que impulsa tu éxito.</p>
+						<div class="hero-actions">
+							<a href="#carreras" class="btn primary">Ver Carreras</a>
+							<a href="#contacto" class="btn ghost">Solicitar Información</a>
+						</div>
+					</div>
+					<div class="hero-card">
+						<div class="stat">
+							<strong>+50</strong>
+							<span>Carreras</span>
+						</div>
+						<div class="stat">
+							<strong>+1200</strong>
+							<span>Proyectos</span>
+						</div>
+						<div class="stat">
+							<strong>Alianzas</strong>
+							<span>Empresas &amp; Labs</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="carreras" class="section container">
+				<h2 class="section-title">Carreras destacadas</h2>
+				<p class="section-sub">Programas diseñados para formar profesionales innovadores y éticos.</p>
+
+				<div class="grid cards">
+					<article class="card">
+						<svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L2 7v7c0 5 5 9 10 9s10-4 10-9V7l-10-5z"></path></svg>
+						<h3>Ingeniería de Sistemas</h3>
+						<p>Formación en desarrollo de software, IA y ciberseguridad con prácticas en la industria.</p>
+						<a class="card-cta" href="#contacto">Más info</a>
+					</article>
+
+					<article class="card">
+						<svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L2 7v7c0 5 5 9 10 9s10-4 10-9V7l-10-5z"></path></svg>
+						<h3>Ingeniería Civil</h3>
+						<p>Énfasis en diseño estructural, obras civiles y gestión de proyectos sostenibles.</p>
+						<a class="card-cta" href="#contacto">Más info</a>
+					</article>
+
+					<article class="card">
+						<svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L2 7v7c0 5 5 9 10 9s10-4 10-9V7l-10-5z"></path></svg>
+						<h3>Medicina</h3>
+						<p>Programa orientado a la atención integral, investigación clínica y servicio comunitario.</p>
+						<a class="card-cta" href="#contacto">Más info</a>
+					</article>
+
+					<article class="card">
+						<svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2L2 7v7c0 5 5 9 10 9s10-4 10-9V7l-10-5z"></path></svg>
+						<h3>Arquitectura</h3>
+						<p>Diseño creativo, urbanismo y soluciones sostenibles para entornos habitables.</p>
+						<a class="card-cta" href="#contacto">Más info</a>
+					</article>
+				</div>
+			</section>
+
+			<section id="beneficios" class="section alt">
+				<div class="container">
+					<h2 class="section-title">¿Por qué estudiar en la ESPE?</h2>
+					<div class="grid features">
+						<div class="feature">
+							<h4>Docentes expertos</h4>
+							<p>Profesores con trayectoria académica y experiencia en proyectos reales.</p>
+						</div>
+						<div class="feature">
+							<h4>Infraestructura</h4>
+							<p>Laboratorios modernos, bibliotecas y espacios colaborativos para crear.</p>
+						</div>
+						<div class="feature">
+							<h4>Movilidad y prácticas</h4>
+							<p>Convenios con empresas y oportunidades de intercambio internacional.</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="contacto" class="section container contact">
+				<h2 class="section-title">Solicitar información</h2>
+				<p class="section-sub">Déjanos tus datos y te contactamos con el plan de estudios y próximos pasos.</p>
+
+				<form class="contact-form" onsubmit="handleSubmit(event)">
+					<input type="text" name="nombre" placeholder="Tu nombre" required>
+					<input type="email" name="email" placeholder="Tu correo" required>
+					<select name="carrera">
+						<option value="Ingenieria de Sistemas">Ingeniería de Sistemas</option>
+						<option value="Ingenieria Civil">Ingeniería Civil</option>
+						<option value="Medicina">Medicina</option>
+						<option value="Arquitectura">Arquitectura</option>
+					</select>
+					<button type="submit" class="btn primary">Enviar</button>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<div>© <strong>ESPE</strong> - Inspira tu futuro</div>
+				<div class="socials">Síguenos: <a href="#">Instagram</a> · <a href="#">Facebook</a></div>
+			</div>
+		</footer>
+
+		<script>
+			function handleSubmit(e) {
+				e.preventDefault();
+				const form = e.target;
+				const name = form.nombre.value;
+				alert('Gracias, ' + name + '! Nos contactaremos pronto.');
+				form.reset();
+			}
+		</script>
+	</body>
+</html>
+
